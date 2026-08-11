@@ -1,0 +1,8 @@
+# Code::Blocks / C++ build outputs
+bin/
+obj/
+*.depend
+*.layout
+*.exe
+*.o
+.DS_Store
